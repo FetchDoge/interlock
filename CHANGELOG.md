@@ -7,6 +7,13 @@ the current version is `interlock.__version__` (mirrored into `VERSION` by
 `scripts/release.sh`).
 
 ## [Unreleased]
+### Changed
+- README evidence refreshed: the test count now reads 81 (was 68, from
+  2026-10-15 at `68f2d6e`), re-verified 2026-12-28 on `main` at `5c3edde`
+  with `pytest -q` — 81 passed, including the commit-point regression
+  suite in `tests/test_inflight.py`. The repository description's test
+  count was updated to match. No code changes.
+
 ### Added
 - `Interlock.execute(lease, action, target, effect)`: the gate is re-proven at the commit
   point, atomically with registering the effect as in flight. `EStop.engage()` and
